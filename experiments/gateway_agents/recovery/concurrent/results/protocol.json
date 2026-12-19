@@ -1,0 +1,442 @@
+{
+  "training_seeds": [
+    5101,
+    5102,
+    5103,
+    5104,
+    5105,
+    5106,
+    5107,
+    5108,
+    5109,
+    5110
+  ],
+  "development_seeds": [
+    821,
+    822,
+    823
+  ],
+  "validation_choices": {
+    "drama": 0.01,
+    "zoo": 2
+  },
+  "selection_sha": "d9ca47624e2a6f37513a381ae42a7892ed7cdd185e582b133a9a03e4acd55860",
+  "shapes": {
+    "main": {
+      "gateways": 36,
+      "sources": 14,
+      "relays": 21,
+      "failed": 4
+    },
+    "g11": {
+      "gateways": 11,
+      "sources": 4,
+      "relays": 6,
+      "failed": 1
+    },
+    "g25": {
+      "gateways": 25,
+      "sources": 10,
+      "relays": 14,
+      "failed": 2
+    },
+    "g64": {
+      "gateways": 64,
+      "sources": 25,
+      "relays": 38,
+      "failed": 6
+    },
+    "g88": {
+      "gateways": 88,
+      "sources": 35,
+      "relays": 52,
+      "failed": 9
+    },
+    "g100": {
+      "gateways": 100,
+      "sources": 40,
+      "relays": 59,
+      "failed": 10
+    },
+    "active1": {
+      "gateways": 36,
+      "sources": 1,
+      "relays": 21,
+      "failed": 4
+    },
+    "active4": {
+      "gateways": 36,
+      "sources": 4,
+      "relays": 21,
+      "failed": 4
+    },
+    "active7": {
+      "gateways": 36,
+      "sources": 7,
+      "relays": 21,
+      "failed": 4
+    },
+    "active10": {
+      "gateways": 36,
+      "sources": 10,
+      "relays": 21,
+      "failed": 4
+    },
+    "one_down": {
+      "gateways": 36,
+      "sources": 14,
+      "relays": 21,
+      "failed": 1
+    },
+    "two_down": {
+      "gateways": 36,
+      "sources": 14,
+      "relays": 21,
+      "failed": 2
+    },
+    "cluster": {
+      "gateways": 36,
+      "sources": 14,
+      "relays": 21,
+      "failed": 4
+    },
+    "loss15": {
+      "gateways": 36,
+      "sources": 14,
+      "relays": 21,
+      "failed": 4
+    }
+  },
+  "scenario_order": [
+    "main",
+    "g11",
+    "g25",
+    "g64",
+    "g88",
+    "g100",
+    "active1",
+    "active4",
+    "active7",
+    "active10",
+    "one_down",
+    "two_down",
+    "cluster",
+    "loss15"
+  ],
+  "main_names": [
+    "ours",
+    "dqn",
+    "drama",
+    "drama_plus",
+    "no_queue",
+    "no_history",
+    "fixed",
+    "event",
+    "periodic",
+    "graph_full",
+    "graph_td",
+    "home",
+    "zoo",
+    "zoo_full",
+    "zoo_plus",
+    "history",
+    "history_plus",
+    "load",
+    "load_plus",
+    "reassign",
+    "attach"
+  ],
+  "extra_names": [
+    "ours",
+    "dqn",
+    "drama",
+    "drama_plus",
+    "event",
+    "home",
+    "zoo",
+    "history_plus",
+    "load_plus"
+  ],
+  "trained": [
+    "ours",
+    "dqn",
+    "drama",
+    "drama_plus",
+    "no_queue",
+    "no_history",
+    "fixed",
+    "event",
+    "periodic",
+    "graph_full",
+    "graph_td"
+  ],
+  "reuse": {
+    "reassign": "ours",
+    "attach": "drama"
+  },
+  "configs": {
+    "ours": {
+      "kind": "dqn",
+      "coordinate": true,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 4
+    },
+    "dqn": {
+      "kind": "dqn",
+      "coordinate": false,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 4
+    },
+    "drama": {
+      "kind": "graph",
+      "coordinate": false,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.01,
+      "probe_window": 4
+    },
+    "drama_plus": {
+      "kind": "graph",
+      "coordinate": true,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.01,
+      "probe_window": 4
+    },
+    "no_queue": {
+      "kind": "dqn",
+      "coordinate": true,
+      "rotate": true,
+      "history": true,
+      "queue": false,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 4
+    },
+    "no_history": {
+      "kind": "dqn",
+      "coordinate": true,
+      "rotate": true,
+      "history": false,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 4
+    },
+    "fixed": {
+      "kind": "dqn",
+      "coordinate": true,
+      "rotate": false,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 4
+    },
+    "event": {
+      "kind": "dqn",
+      "coordinate": true,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "event",
+      "alpha": 0.0,
+      "probe_window": 4
+    },
+    "periodic": {
+      "kind": "dqn",
+      "coordinate": true,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "every4",
+      "alpha": 0.0,
+      "probe_window": 4
+    },
+    "graph_full": {
+      "kind": "graph",
+      "coordinate": false,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 1.0,
+      "probe_window": 4
+    },
+    "graph_td": {
+      "kind": "graph",
+      "coordinate": false,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 4
+    },
+    "home": {
+      "kind": "home",
+      "coordinate": false,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 4
+    },
+    "zoo": {
+      "kind": "zoo",
+      "coordinate": false,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 2
+    },
+    "zoo_full": {
+      "kind": "zoo",
+      "coordinate": false,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 96
+    },
+    "zoo_plus": {
+      "kind": "zoo",
+      "coordinate": true,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 2
+    },
+    "history": {
+      "kind": "history",
+      "coordinate": false,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 4
+    },
+    "history_plus": {
+      "kind": "history",
+      "coordinate": true,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 4
+    },
+    "load": {
+      "kind": "load",
+      "coordinate": false,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 4
+    },
+    "load_plus": {
+      "kind": "load",
+      "coordinate": true,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 4
+    },
+    "reassign": {
+      "kind": "dqn",
+      "coordinate": false,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.0,
+      "probe_window": 4
+    },
+    "attach": {
+      "kind": "graph",
+      "coordinate": true,
+      "rotate": true,
+      "history": true,
+      "queue": true,
+      "messages": "full",
+      "alpha": 0.01,
+      "probe_window": 4
+    }
+  },
+  "train": {
+    "blocks": 40,
+    "parallel": 10,
+    "width": 32,
+    "message": 16,
+    "input_width": 15,
+    "batch": 128,
+    "replay": 32768,
+    "lr": 0.0015,
+    "gamma": 0.45,
+    "target_tau": 0.02,
+    "primary": "last weights, no test selection"
+  },
+  "test": {
+    "base": 24500000,
+    "validation_base": 13400000,
+    "batch": 64,
+    "counts": {
+      "g11": 2,
+      "g25": 2,
+      "main": 16,
+      "g64": 2,
+      "g88": 2,
+      "g100": 2,
+      "active1": 2,
+      "active4": 2,
+      "active7": 2,
+      "active10": 2,
+      "one_down": 2,
+      "two_down": 2,
+      "cluster": 2,
+      "loss15": 2
+    },
+    "outage": 64,
+    "gap": 24,
+    "cap": 40,
+    "sources_per_trial": "shapes",
+    "fanout": 5
+  },
+  "primary": "main / restricted mean T3 per source, then per trial then per seed",
+  "comparisons": [
+    "drama",
+    "zoo"
+  ],
+  "decision": "Two paired Student t 97.5% CIs on 10 seed means (ours minus reference). Both upper limits must be below zero.",
+  "core_sha256": {
+    "traffic.py": "ab422ced2c1e3e3b5f723a45c088b6e9e28b2255908b5f92e113ae250c0784ef",
+    "qnet.py": "3ed3f6503e4a579373eae3ce9788b3d7a86d9169799601fcfba10411a51cd974",
+    "cooperation.py": "ebec21392b3b3d217cb4ed928157c14600b33a735c8b43752fc09b95578d215e",
+    "select_controls.py": "8fbca6dd474f2dac840dd05d059618707d42b511c3e4046281532efbf8642c22",
+    "run_study.py": "39b5f3e714fe77fe65a310d2c5695b2fc8657e29d003ce5a5d7a0855c0339af9",
+    "实验设计.md": "f92a2d62400624317ebd4013f8b354f1cc28db0e6843cb5150c8d70ee774a18b"
+  }
+}

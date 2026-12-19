@@ -1,0 +1,236 @@
+{
+  "stage": "prospective extension after the proportional expansion experiment",
+  "parent_hash": "89dcb639f9daabceb98aec8e3ceedfc70c7b2ded9af6dbcd2fafa5b8fd6106be",
+  "test_base": 47000000,
+  "batch": 64,
+  "seeds": [
+    5101,
+    5102,
+    5103,
+    5104,
+    5105,
+    5106,
+    5107,
+    5108,
+    5109,
+    5110
+  ],
+  "topology": {
+    "11": "g11",
+    "25": "g25",
+    "36": "main",
+    "64": "g64",
+    "88": "g88",
+    "100": "g100"
+  },
+  "cases": {
+    "shared32": {
+      "resources": 32,
+      "per_seed": 256,
+      "methods": [
+        "ours",
+        "dqn",
+        "drama",
+        "zoo",
+        "drama_plus",
+        "load_plus"
+      ],
+      "slots": 64,
+      "shock": true,
+      "sizes": [
+        11,
+        25,
+        36,
+        64,
+        88,
+        100
+      ]
+    },
+    "dedicated": {
+      "resources": 0,
+      "per_seed": 256,
+      "methods": [
+        "ours",
+        "dqn",
+        "drama",
+        "zoo",
+        "drama_plus",
+        "load_plus"
+      ],
+      "slots": 64,
+      "shock": true,
+      "sizes": [
+        11,
+        25,
+        36,
+        64,
+        88,
+        100
+      ]
+    },
+    "shared16": {
+      "resources": 16,
+      "per_seed": 128,
+      "methods": [
+        "ours",
+        "drama",
+        "load_plus"
+      ],
+      "slots": 64,
+      "shock": true,
+      "sizes": [
+        11,
+        25,
+        36,
+        64,
+        88,
+        100
+      ]
+    },
+    "shared64": {
+      "resources": 64,
+      "per_seed": 128,
+      "methods": [
+        "ours",
+        "drama",
+        "load_plus"
+      ],
+      "slots": 64,
+      "shock": true,
+      "sizes": [
+        11,
+        25,
+        36,
+        64,
+        88,
+        100
+      ]
+    },
+    "pooled32": {
+      "resources": -32,
+      "per_seed": 128,
+      "methods": [
+        "ours",
+        "drama",
+        "load_plus"
+      ],
+      "slots": 64,
+      "shock": true,
+      "sizes": [
+        11,
+        25,
+        36,
+        64,
+        88,
+        100
+      ]
+    },
+    "no_second": {
+      "resources": 32,
+      "per_seed": 128,
+      "methods": [
+        "ours",
+        "drama",
+        "load_plus"
+      ],
+      "slots": 64,
+      "shock": false,
+      "sizes": [
+        11,
+        25,
+        36,
+        64,
+        88,
+        100
+      ]
+    },
+    "long32": {
+      "resources": 32,
+      "per_seed": 128,
+      "methods": [
+        "ours",
+        "drama",
+        "zoo"
+      ],
+      "slots": 144,
+      "shock": true,
+      "sizes": [
+        36,
+        64,
+        100
+      ]
+    },
+    "long16": {
+      "resources": 16,
+      "per_seed": 128,
+      "methods": [
+        "ours",
+        "drama"
+      ],
+      "slots": 144,
+      "shock": true,
+      "sizes": [
+        36,
+        64,
+        100
+      ]
+    }
+  },
+  "primary_case": "shared32",
+  "contrasts": [
+    "64 minus 36",
+    "100 minus 11"
+  ],
+  "endpoints": [
+    "per-source restricted mean T3",
+    "loss_pct"
+  ],
+  "ci": "descriptive paired two-sided 95% t intervals on 10 seed means",
+  "files": {
+    "实验设计.md": "bf26e2d4f9a2f3677ed7b5823aed244c1eaf5b68b3c4e755e0f25731649e08f8",
+    "shared_access.py": "696b80a5f66fb1e3b76e037973517ef367c325740caf753a93b2a35e9ace5a1d",
+    "study_fixed.py": "beef6239543874064d2c4f6208f4c27df7a7752e8499f7db347ea63e66dc8888"
+  },
+  "weights": {
+    "ours_5101.npz": "91d34423c613ca20e81b54489bb70fa1eece3819e9d8edb92278de9b10a49586",
+    "ours_5102.npz": "61c51d9e6cee9f66853889c296a61bc4be4a859af3e5015f718525e60e54d350",
+    "ours_5103.npz": "e1cd006fb1b67e393e999dc07e99d8ff2e714fc0445cac86030228886c86dc86",
+    "ours_5104.npz": "51e2e7cf00a885c8613a7d0cb3884ce89651050e1ae28aef1d3c5d8f4e0c3ee5",
+    "ours_5105.npz": "ac6e9ead84949f330d3cf8b3f10ed96582baa3923b390a3455286c04e0e45740",
+    "ours_5106.npz": "9c854a88088d1465027d610889874681d7e753ea8957e5fc73a10bce673efd1b",
+    "ours_5107.npz": "0f54a277174e0ef85cb19b2bae34a6ac0bbd4b35ff8ebf3e4e197d43e74d42c7",
+    "ours_5108.npz": "2d2b093e828ac15084783aab9b1f1d828a718975c2ea3444132f0bbcd6466cef",
+    "ours_5109.npz": "88d49bed501f94d1484b830a55f0eca2a2d63d688bd70a405cc59c0056aa53f8",
+    "ours_5110.npz": "67db6e0a51bd2670cf1075f00869341943e7d4d04f947ab52d04b88c294eedbf",
+    "dqn_5101.npz": "ebb2e8685a800177e8345254a3fae52f71909f7e57622fdd5275d3696ba72a93",
+    "dqn_5102.npz": "0c5aa261a657d5f7fe9763c3bda730a2087d4cb685f2812e880492763d8851d2",
+    "dqn_5103.npz": "a6e5c4989ba7994acfb0c848dc48585ea4c4c00d6f9aef9fed74c67161e2a72a",
+    "dqn_5104.npz": "502337b2f10d53573fb65ea788abdc3650b2a9dc19aa8db3f587b68ad755e4d5",
+    "dqn_5105.npz": "a2d7c27e535be39cc6c09e20b06dbefd44a6d958540d7f38c4fd65fdd54e8cfd",
+    "dqn_5106.npz": "5f4f9313e6516388b628b86f294e0c632f64d559c5931f4892abefdac9bbe987",
+    "dqn_5107.npz": "45ce74746edd8511bb89aae25e984d16d157089fdceaf418216d05f7342b7821",
+    "dqn_5108.npz": "3fbfc11ea0c60915606c7c8931aa59f52afe50d05b9f21c108fb1d682eb01f90",
+    "dqn_5109.npz": "2c14536d138982033eaab7db8ecfb258831c8d78c86922ad70ec68295097e021",
+    "dqn_5110.npz": "935209ac4ba9adb9da6c15eda6760e58f88d5cb415649224f11e0db42f61296c",
+    "drama_5101.npz": "7fdd5fe47e50a74e5821a0402b0681dc71b052fa67b654ce26353461f49c65c4",
+    "drama_5102.npz": "933965104cae2f94324650da76770e26d890f65abf83a9c0bed3869632e8d667",
+    "drama_5103.npz": "a849f1c78822d7c50d3b3b174c655a9e69f1e552ea7c53c4272de64c5ee07cd6",
+    "drama_5104.npz": "8311f34b017b01c973ac54bcd1c6616f5eb178c763e92ca46a463a0e4935a630",
+    "drama_5105.npz": "d6b2069dbee6644297d4cdf87902fd3fb4a8e41eba4d9eab66c06f1bf3cfb78f",
+    "drama_5106.npz": "aa283ef72ffe0b38886e11f902f7a834104eb414ffe95971a4703abe87c40d32",
+    "drama_5107.npz": "e6c76e223e3d94c3d4f0d117329a423184df8816a3c36ce0e8ffb5fd147f15be",
+    "drama_5108.npz": "b2500e3258315d7d427d25a80a40b3c77ae2c6e45ab3937c4ca563cc373e73fc",
+    "drama_5109.npz": "e0685034444d9ceef4ad656c472911c42e241d9ecf49ab31339d228bf661b58b",
+    "drama_5110.npz": "5a3bc6c85b1cfe04881b8cda8d58fa20406e536f057c8297551772d17c32c720",
+    "drama_plus_5101.npz": "844a5023830b3c1f3c173cab42c9e16b8afcc073e4633df5529bcb342643cd94",
+    "drama_plus_5102.npz": "9f50adf508c19000a91c3e231635754b07cd85aefea99bd1af889453c8afbe6f",
+    "drama_plus_5103.npz": "55dd0f1da4d26d060bdeae77fc34cf59368949a6526ec9b8b36b1af86d896d23",
+    "drama_plus_5104.npz": "7bbf3eaafc17d9509cf954172f51290d595699d6ebccd8a87d84b83ba9f8e326",
+    "drama_plus_5105.npz": "66fa1dd7742d41e411bcc0d9af1e1d691aa917e4be4e714b33ce2f4f55557946",
+    "drama_plus_5106.npz": "efbdbf4c5b91be39af6b3285e80874c55392966930dd6b76cb9d36ad090fee05",
+    "drama_plus_5107.npz": "ba70303b7b7c5accb90276d8432e845904df87e4d7d4126cf5564ff81bc9bf2b",
+    "drama_plus_5108.npz": "82e453de289cf1bd6b316b72c0adf1d23af73664939cad9a0f3271067a490618",
+    "drama_plus_5109.npz": "92de0a02bf2f76689cced692b6ef3264e33d3f9814e1ea788be2a5bd5ceb6654",
+    "drama_plus_5110.npz": "55329d4e17ce1f4c6b586147f1983b50b995c7bc8d5e1cb4330fdd3204663764"
+  }
+}

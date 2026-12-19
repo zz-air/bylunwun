@@ -1,0 +1,2 @@
+# Python 3.12.16 was used for the archived experiment.
+numpy==2.3.5

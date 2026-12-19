@@ -1,0 +1,31 @@
+{
+  "groups": [
+    36,
+    64,
+    100
+  ],
+  "methods": [
+    "ours",
+    "dqn",
+    "drama",
+    "drama_plus"
+  ],
+  "seeds": [
+    5101,
+    5102,
+    5103,
+    5104,
+    5105,
+    5106,
+    5107,
+    5108,
+    5109,
+    5110
+  ],
+  "parent": "d6f15075278e04c5bf5dc65307461ef54c1145f4cb25213226b4c7738b4b6f2a",
+  "hashes": {
+    "retrain.py": "e523e8b8b548356b43e7d543168e93a846a5e0dc149f11ae0facdeca7e67f62a",
+    "重新训练说明.md": "0631844ebd8530909e591023cbfcee6144f573396ebbe23306325a5514d857e7"
+  },
+  "stage": "additional training sensitivity, matching original environment/initialization seeds"
+}

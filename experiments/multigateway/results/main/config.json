@@ -1,0 +1,128 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "mode": "train",
+  "regions": 4,
+  "terminals_per_region": 25,
+  "service": 8,
+  "buffer": 16,
+  "frame": 4,
+  "bytes": 8,
+  "slots": 160,
+  "outage": 64,
+  "deadline": 3,
+  "window": 4,
+  "threshold": 90,
+  "methods": [
+    "local",
+    "split",
+    "silent_fit",
+    "silent",
+    "periodic",
+    "event",
+    "full",
+    "rule"
+  ],
+  "study": "main",
+  "policies": {
+    "local": [
+      "local",
+      false,
+      false
+    ],
+    "split": [
+      "split",
+      false,
+      false
+    ],
+    "silent_fit": [
+      "silent_fit",
+      false,
+      false
+    ],
+    "silent": [
+      "silent",
+      false,
+      false
+    ],
+    "periodic": [
+      "periodic",
+      false,
+      false
+    ],
+    "event": [
+      "event",
+      false,
+      false
+    ],
+    "full": [
+      "full",
+      false,
+      false
+    ],
+    "rule": [
+      "rule",
+      false,
+      false
+    ]
+  },
+  "reference_method": "event",
+  "scenes": [
+    "balanced",
+    "hotspot",
+    "switch",
+    "stress"
+  ],
+  "train_seeds": [
+    19400,
+    19401,
+    19402,
+    19403,
+    19404,
+    19405,
+    19406,
+    19407,
+    19408,
+    19409
+  ],
+  "test_base": 731000,
+  "episodes_per_seed": 32,
+  "blocks": 80,
+  "train_slots": 96,
+  "parallel": 32,
+  "batch": 64,
+  "replay": 32768,
+  "width": 32,
+  "gamma": 0.93,
+  "lr": 0.0008,
+  "target_interval": 160,
+  "sha256": {
+    "environment.py": "7c3150d92c7bd9cc4feacd18386944ec0f9a8ce5b5c50746308ff16f5934b78c",
+    "learner.py": "7a76748549b9e296890aa72eb6b512c0250b44919ec79f0c8527a656112608f3",
+    "metrics.py": "d35e0b33fc701a37ef56afb70f73c638102b4de1a5ead527a7f5518c6e83633f",
+    "guard.py": "21157bf7476bc665f61b5eafaff9b04021bcf9eff3acd2e8087d693ca6f9dc49",
+    "run.py": "ac19ab9286b8d4c6d31be10149519117b2223fcb8e8fdbeec561b7dbd90d799d"
+  },
+  "weights_sha256": {
+    "mixed_19400.npz": "b62a1340336e88a3e9b74d2951146f25e88d584afe0ea71778b6a9f17ff8b055",
+    "silent_fit_19400.npz": "bdcf10383fb584796bbd674a98232d79cd452d1060af16a779e3b2052747b2d6",
+    "mixed_19401.npz": "0281db545ff6694a102fadd08d71d38b878c3f20706884ad9e00be17005af327",
+    "silent_fit_19401.npz": "c582f66c3d08a827894a158aa9d23dde151b6f583ed5b22d26406ae46367260d",
+    "mixed_19402.npz": "1c74d4b703c69a9966e43bec2cbacd3cd77231d2b31a1e63b26ad2717e1e252a",
+    "silent_fit_19402.npz": "bfd4b57b032cb5b485629c84e8568637904b63832b0e34f17464d51905ca8116",
+    "mixed_19403.npz": "462205c7ebb04c97b4c012038befec022b759de1382404dd5ff4a8e1c6e150e3",
+    "silent_fit_19403.npz": "58ba4547c33c2b1773a7a75831d8cd5142ed070f8f535012e66da2855fb6b93b",
+    "mixed_19404.npz": "0af7a121c43ad545ddc283f5dc938379dcbd2a244158aa263be7ad6dfa57733a",
+    "silent_fit_19404.npz": "0172ac17d8f55cb66edd89f172f2dad4600b1b570c9cb705b652b25775fa8836",
+    "mixed_19405.npz": "1ddd671dc759a1001d76c858fdef83f5e79ffaa1487af553ddfd0efc3b761162",
+    "silent_fit_19405.npz": "cc5e01f7a81dc2c7ac01d4d0bb904c447440af772c2a7243f139deb48ee7d12f",
+    "mixed_19406.npz": "36fd1fb9aa401075e10f5879c86010c68b02fb246ec8321d67158f9e2d0f8010",
+    "silent_fit_19406.npz": "57b38e440c817f8799a16a34062bbae487180f45b8809a0a9e5dc23bfe08f82b",
+    "mixed_19407.npz": "c0d63f9919a8e9690b231c936afd08d29534e1e771884aa94c248616e056957b",
+    "silent_fit_19407.npz": "7eda589014fb54e7b0711a3d2c76756fdf8ef70ae8bb9e2b5abdbe4206c18815",
+    "mixed_19408.npz": "13558403129150485bf75ab17d8fbc13b9f0da2681dcafd9b201617979c718cc",
+    "silent_fit_19408.npz": "2a04d8b902489fce4cdcefed0961ebdcc9def8d4e5271389a83eed5b07095b81",
+    "mixed_19409.npz": "916e63b61d6befd20a1e222e7beb3570394b861bb24ab3f613ea32c95638d243",
+    "silent_fit_19409.npz": "e1caf55a6d0238e6102bae06179e1f6c1a8a2f50edda7a5171f5f66b411dc852"
+  }
+}

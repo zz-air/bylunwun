@@ -1,0 +1,37 @@
+{
+  "stage": "exploratory, after main test",
+  "base": 33900000,
+  "batches": {
+    "ring": 4,
+    "no_second": 4,
+    "grid36": 4,
+    "grid100": 2
+  },
+  "seeds": [
+    5101,
+    5102,
+    5103,
+    5104,
+    5105,
+    5106,
+    5107,
+    5108,
+    5109,
+    5110
+  ],
+  "methods": [
+    "ours",
+    "dqn",
+    "drama",
+    "zoo",
+    "drama_plus",
+    "load_plus",
+    "event"
+  ],
+  "batch": 64,
+  "hashes": {
+    "geographic.py": "7e09d06cb3fb2103a5ab0ccf6da0fb37a477bd8fa6f48d2970b84c18a065d6de",
+    "补充验证.md": "7b0664b18395c5abc6cf8b76400803c0f3df7337f4b27e3842550347e6fb6a87"
+  },
+  "primary": "89dcb639f9daabceb98aec8e3ceedfc70c7b2ded9af6dbcd2fafa5b8fd6106be"
+}

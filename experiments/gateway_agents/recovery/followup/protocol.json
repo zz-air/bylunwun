@@ -1,0 +1,37 @@
+{
+  "purpose": "exploratory only; no new training",
+  "seeds": [
+    4401,
+    4402,
+    4403,
+    4404,
+    4405,
+    4406,
+    4407,
+    4408,
+    4409,
+    4410
+  ],
+  "seed_base": 86000000,
+  "generate": "base + 100 * seed + batch",
+  "batch_size": 512,
+  "batches": 2,
+  "methods": [
+    "ours",
+    "zoo",
+    "drama",
+    "receipt",
+    "miss1",
+    "miss2",
+    "rule_miss1"
+  ],
+  "scenes": [
+    "double",
+    "silent",
+    "loss15",
+    "loss30",
+    "sustained"
+  ],
+  "reference": "65abcd405c175c2a75810448a452bd962dde1efe83ebe58b7f607abf730c3411",
+  "source": "1bf2b91a94f360a08d170eb0bc6b9ec2826105a17bf989cb9a25515cb2865541"
+}

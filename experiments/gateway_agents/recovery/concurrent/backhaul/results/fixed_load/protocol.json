@@ -1,0 +1,37 @@
+{
+  "stage": "post-hoc traffic-matched control on the 14 common source IDs",
+  "parent": "d6f15075278e04c5bf5dc65307461ef54c1145f4cb25213226b4c7738b4b6f2a",
+  "limits": [
+    "shared32",
+    "dedicated"
+  ],
+  "methods": [
+    "ours",
+    "drama",
+    "load_plus"
+  ],
+  "sizes": [
+    36,
+    64,
+    88,
+    100
+  ],
+  "seeds": [
+    5101,
+    5102,
+    5103,
+    5104,
+    5105,
+    5106,
+    5107,
+    5108,
+    5109,
+    5110
+  ],
+  "subset": 14,
+  "per_seed": 256,
+  "files": {
+    "fixed_load.py": "b1e9bf499e92716be059270570e613f3fbb750f5a5ce0f770fcc62687bf183f0",
+    "定负荷对照.md": "fd6c799ac7ee11ca613daa18c8eb73a40532edb3a79458288d0994a126dc38b0"
+  }
+}

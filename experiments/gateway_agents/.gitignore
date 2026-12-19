@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+replication/
+.DS_Store
